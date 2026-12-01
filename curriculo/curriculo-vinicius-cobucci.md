@@ -1,5 +1,5 @@
 # VINICIUS LOPES ROCHA COBUCCI
-**Coordenador de Canais & Executivo de Inside Sales | Gestão Comercial · Parceiros Estratégicos · Dados & IA**\
+**Executivo de Inside Sales & Coordenador de Canais | Gestão Comercial · Parceiros Estratégicos · Dados & IA**\
 São Paulo, SP · Disponível para remoto · (11) 97300-8088 · vinicule@gmail.com · linkedin.com/in/vinicius-cobucci
 
 ---
@@ -21,8 +21,8 @@ Profissional comercial com histórico de **alta performance** na TOTVS, maior em
 ## EXPERIÊNCIA PROFISSIONAL
 
 ### TOTVS — São Paulo, SP (Híbrido)
-**Coordenador de Canais** | out/2026 – atual\
-**Executivo de Inside Sales** | mai/2025 – atual · *promoção para Inside Sales II prevista para dez/2026*
+**Executivo de Inside Sales** | mai/2025 – atual · *promoção para Inside Sales II prevista para dez/2026*\
+**Coordenador de Canais** | out/2026 – atual
 
 - **280% da meta no 1º trimestre de 2026** e **123% da meta de receita recorrente no 1º semestre**, com reconhecimento entre os destaques de resultado do time.
 - **Meta anual de 2026 100% atingida** ainda em novembro.
