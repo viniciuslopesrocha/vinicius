@@ -1,5 +1,5 @@
 # VINICIUS LOPES ROCHA
-**Executivo de Inside Sales II | Coordenador de Canais | Vendas B2B SaaS & ERP**
+**Executivo de Inside Sales II | Coordenador de Canais | Vendas B2B SaaS & ERP**\
 São Paulo, SP · (11) 9XXXX-XXXX · [seu e-mail] · linkedin.com/in/[seu-perfil]
 
 ---
@@ -22,7 +22,7 @@ Profissional de vendas B2B com experiência em **inside sales, gestão de cartei
 ## EXPERIÊNCIA PROFISSIONAL
 
 ### TOTVS — São Paulo, SP (Híbrido)
-**Executivo de Inside Sales II & Coordenador de Canais** | [mês/ano da promoção] – atual
+**Executivo de Inside Sales II & Coordenador de Canais** | [mês/ano da promoção] – atual\
 **Executivo de Inside Sales** | mai/2025 – [mês/ano]
 
 - Promovido a **Inside Sales II** e acumulando a **coordenação de canais** em menos de [X] meses, em reconhecimento a desempenho acima da meta.
@@ -34,11 +34,13 @@ Profissional de vendas B2B com experiência em **inside sales, gestão de cartei
 
 ### Dr. Tis — São Paulo, SP (Remoto)
 **Executivo de Contas** | set/2024 – mar/2025
+
 - Gerenciei carteira de **[X] clientes**, conduzindo renovações, upsell e expansão de contas.
 - Responsável por **[X]% da receita recorrente** da carteira / taxa de renovação de **[X]%**.
 - Conduzi negociações comerciais e apresentações de solução para decisores.
 
 **Suporte ao Cliente** | set/2024 – jan/2025
+
 - Atendi **[X] chamados/mês** com foco em resolução no primeiro contato e satisfação (CSAT [X]).
 - Mapeei oportunidades comerciais durante o atendimento, o que motivou a promoção para Executivo de Contas em 5 meses.
 
